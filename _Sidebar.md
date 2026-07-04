@@ -7,6 +7,7 @@ _Write an intro for this page above the generated block._
 
 - [[False Worlds Reference]]
 - [[Functions Reference]]
+- [[linked_portal_door]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 <!-- END GENERATED API REFERENCE -->
