@@ -7,16 +7,16 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`wp.addfalseworld`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_falseworlds.lua#L15)(`T`: _unknown_) | - |
-| [`wp.GetFirstPortalHit`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L127)(`source`: _unknown_, `direction`: _unknown_) -> `{ `[`Entity`](https://wiki.facepunch.com/gmod/Entity)` = nil, Distance = 0, HitPos = unknown }` | Returns the first portal hit starting from a source position and given the direction of the vector |
-| [`wp.GetRecurseDepth`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L80)() -> `integer` | - |
-| [`wp.IsEnabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L75)() -> `boolean` | - |
-| [`wp.IsGhosting`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_ghosts.lua#L28)(`ent`: _unknown_) -> `boolean` | Lets a consumer that also drives ent's RenderOverride yield to us while we ghost it. |
-| [`wp.IsRenderingPortalView`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L89)() -> `boolean` | - |
-| [`wp.LoadFolder`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/autorun/worldportals_init.lua#L8)(`folder`: _unknown_, `noprefix`: _unknown_) | - |
-| [`wp.RegisterPortal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_portals.lua#L17)(`portal`: _unknown_) | - |
-| [`wp.TransformPortalAngle`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L115)(`angle`: _unknown_, `portal`: _unknown_, `exit_portal`: _unknown_) | Transforms an angle from one portal to another |
-| [`wp.TransformPortalPos`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L80)(`vec`: _unknown_, `portal`: _unknown_, `exit_portal`: _unknown_) | Transforms a position from one portal to another |
-| [`wp.TransformPortalVector`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L101)(`vec`: _unknown_, `portal`: _unknown_, `exit_portal`: _unknown_) | Transforms a vector (direction) through a portal pair: same WorldToLocal -> 180-yaw mirror -> LocalToWorld pipeline as the position/angle transforms, so it's a real rotation at any pitch/roll (Euler-angle subtraction would flip velocity on pitched/rolled pairs). |
-| [`wp.UnregisterPortal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_portals.lua#L24)(`portal`: _unknown_) | - |
+| [`wp.addfalseworld`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_falseworlds.lua#L16)(`T`: [`worldportals_false_world`](False-Worlds-Reference#worldportals_false_world)) | - |
+| [`wp.GetFirstPortalHit`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L148)(`source`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `direction`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `{ `[`Entity`](https://wiki.facepunch.com/gmod/Entity)` = nil, Distance = 0, HitPos = unknown }` | Returns the first portal hit starting from a source position and given the direction of the vector |
+| [`wp.GetRecurseDepth`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L81)() -> `integer` | - |
+| [`wp.IsEnabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L76)() -> `boolean` | - |
+| [`wp.IsGhosting`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_ghosts.lua#L29)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `boolean` | Lets a consumer that also drives ent's RenderOverride yield to us while we ghost it. |
+| [`wp.IsRenderingPortalView`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L90)() -> `boolean` | - |
+| [`wp.LoadFolder`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/autorun/worldportals_init.lua#L10)(`folder`: `string`, `noprefix`: `boolean?`) | - |
+| [`wp.RegisterPortal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_portals.lua#L18)(`portal`: [`linked_portal_door`](linked_portal_door)) | - |
+| [`wp.TransformPortalAngle`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L134)(`angle`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `portal`: [`linked_portal_door`](linked_portal_door), `exit_portal`: [`linked_portal_door`](linked_portal_door)) | Transforms an angle from one portal to another |
+| [`wp.TransformPortalPos`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L93)(`vec`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `portal`: [`linked_portal_door`](linked_portal_door), `exit_portal`: [`linked_portal_door`](linked_portal_door)) | Transforms a position from one portal to another |
+| [`wp.TransformPortalVector`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_utils.lua#L117)(`vec`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `portal`: [`linked_portal_door`](linked_portal_door), `exit_portal`: [`linked_portal_door`](linked_portal_door)) | Transforms a vector (direction) through a portal pair: same WorldToLocal -> 180-yaw mirror -> LocalToWorld pipeline as the position/angle transforms, so it's a real rotation at any pitch/roll (Euler-angle subtraction would flip velocity on pitched/rolled pairs). |
+| [`wp.UnregisterPortal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_portals.lua#L26)(`portal`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | - |
 <!-- END GENERATED API REFERENCE -->

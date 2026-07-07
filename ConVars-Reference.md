@@ -12,7 +12,7 @@ _Write an intro for this page above the generated block._
 | [`worldportals_enabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L47) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Enable World Portals rendering. When 0, portals don't render and entity Draw bails - frees the per-frame engine RenderView allocations the recursion produces. |
 | [`worldportals_ghosts`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_ghosts.lua#L11) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Render props through portals as they are passing through them |
 | [`worldportals_recurse_depth`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L48) | `2` (1-9) | `FCVAR_ARCHIVE` | Client | World Portals - Maximum portal recursion depth |
-| [`worldportals_show_self`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L978) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Show your own body inside portals |
+| [`worldportals_show_self`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L1047) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Show your own body inside portals |
 | [`worldportals_teleport_fraction`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/init.lua#L12) | `0.9` (0-1) | `FCVAR_ARCHIVE` | Server | Fraction (0-1) of a prop's depth that must pass through a portal before it teleports: 0 = leading edge, 0.5 = centre, 1 = fully through |
 
 ## Console Commands
@@ -28,7 +28,7 @@ _Developer-facing debug convars and commands._
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
 | [`worldportals_debug`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_debug.lua#L3) | `0` (0-3) | `FCVAR_ARCHIVE` | Client | World Portals - Debug overlay (0=off, 1=clipped to visible, 2=rendered only, 3=all incl. culled) |
-| [`worldportals_debug_3d`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_debug.lua#L162) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - Per-eye 3D render-decision overlay |
+| [`worldportals_debug_3d`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_debug.lua#L163) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - Per-eye 3D render-decision overlay |
 | [`worldportals_debug_collision`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_frame/cl_init.lua#L3) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - draw portal collision frames (debug) |
 | [`worldportals_debug_predict`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_predictdebug.lua#L9) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | Show predicted player teleport debug HUD |
 | [`worldportals_debug_voidsky`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_voidsky.lua#L10) | `0` | `FCVAR_ARCHIVE` | Client | - |
