@@ -9,10 +9,10 @@ _Write an intro for this page above the generated block._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| [`worldportals_enabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L47) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Enable World Portals rendering. When 0, portals don't render and entity Draw bails - frees the per-frame engine RenderView allocations the recursion produces. |
+| [`worldportals_enabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L48) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Enable World Portals rendering. When 0, portals don't render and entity Draw bails - frees the per-frame engine RenderView allocations the recursion produces. |
 | [`worldportals_ghosts`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_ghosts.lua#L11) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Render props through portals as they are passing through them |
-| [`worldportals_recurse_depth`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L48) | `2` (1-9) | `FCVAR_ARCHIVE` | Client | World Portals - Maximum portal recursion depth |
-| [`worldportals_show_self`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L1047) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Show your own body inside portals |
+| [`worldportals_recurse_depth`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L49) | `2` (1-9) | `FCVAR_ARCHIVE` | Client | World Portals - Maximum portal recursion depth |
+| [`worldportals_show_self`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L1048) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Show your own body inside portals |
 | [`worldportals_teleport_fraction`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/init.lua#L12) | `0.9` (0-1) | `FCVAR_ARCHIVE` | Server | Fraction (0-1) of a prop's depth that must pass through a portal before it teleports: 0 = leading edge, 0.5 = centre, 1 = fully through |
 
 ## Console Commands
