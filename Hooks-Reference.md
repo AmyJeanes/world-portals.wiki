@@ -11,7 +11,7 @@ Listen with `hook.Add(name, id, func)`.
 
 | Hook | Realm |
 |-|-|
-| [`wp-allowthickportal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/cl_init.lua#L21)(`self`: _unknown_, `exitPortal`: [`linked_portal_door`](linked_portal_door)) | Client |
+| [`wp-allowthickportal`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/cl_init.lua#L21)(`self`: [`linked_portal_door`](linked_portal_door), `exitPortal`: [`linked_portal_door`](linked_portal_door)) | Client |
 | [`wp-nocollide`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sv_collision.lua#L43)(`portal`: [`linked_portal_door`](linked_portal_door), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
 | [`wp-postdraw`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/cl_init.lua#L169)(`self`: [`linked_portal_door`](linked_portal_door), `exitPortal`: [`linked_portal_door`](linked_portal_door)) | Client |
 | [`wp-postrender`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L1006)(`portal`: [`linked_portal_door`](linked_portal_door), `exitPortal`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `plyOrigin`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `depth`: `number`) | Client |
