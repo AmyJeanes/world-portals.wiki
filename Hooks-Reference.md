@@ -22,6 +22,6 @@ Listen with `hook.Add(name, id, func)`.
 | [`wp-shouldrender`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/cl_render.lua#L512)(`portal`: [`linked_portal_door`](linked_portal_door), `exitPortal`: [`linked_portal_door`](linked_portal_door), `camOrigin`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `camAngle`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `camFOV`: `number`, `renderDepth`: `any`) | Client |
 | [`wp-shouldtp`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_teleport.lua#L95)(`portal`: `any`, `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | Shared |
 | [`wp-teleport`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/cl_init.lua#L214)(`portal`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `new_pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `new_angle`: [`Angle`](https://wiki.facepunch.com/gmod/Angle)) | Shared |
-| [`wp-trace`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_teleport.lua#L222)(`portal.Entity`: `any?`) | Shared |
-| [`wp-tracefilter`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_teleport.lua#L226)(`portal.Entity`: `any?`) | Shared |
+| [`wp-trace`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_teleport.lua#L234)(`portal.Entity`: `any?`) | Shared |
+| [`wp-tracefilter`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/worldportals/sh_teleport.lua#L209)(`exit`: [`linked_portal_door`](linked_portal_door)) | Shared |
 <!-- END GENERATED API REFERENCE -->
