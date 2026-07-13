@@ -9,12 +9,12 @@ _Write an intro for this page above the generated block._
 
 | Variable | Type | Getter | Setter |
 |-|-|-|-|
-| [`CollisionEnabled`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L183) | `boolean` | `ENT:GetCollisionEnabled()` | `ENT:SetCollisionEnabled(value)` |
 | [`CustomLink`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L177) | `string` | `ENT:GetCustomLink()` | `ENT:SetCustomLink(value)` |
 | [`CustomModel`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L190) | `string` | `ENT:GetCustomModel()` | `ENT:SetCustomModel(value)` |
 | [`CustomModelAngOffset`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L189) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetCustomModelAngOffset()` | `ENT:SetCustomModelAngOffset(value)` |
 | [`CustomModelPosOffset`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L188) | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | `ENT:GetCustomModelPosOffset()` | `ENT:SetCustomModelPosOffset(value)` |
 | [`DisappearDist`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L172) | `number` | `ENT:GetDisappearDist()` | `ENT:SetDisappearDist(value)` |
+| [`EnableCollision`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L183) | `boolean` | `ENT:GetEnableCollision()` | `ENT:SetEnableCollision(value)` |
 | [`EnableTeleport`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L182) | `boolean` | `ENT:GetEnableTeleport()` | `ENT:SetEnableTeleport(value)` |
 | [`Exit`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L168) | `linked_portal_door` | `ENT:GetExit()` | `ENT:SetExit(value)` |
 | [`ExitAngOffset`](https://github.com/AmyJeanes/world-portals/blob/dev/lua/entities/linked_portal_door/shared.lua#L186) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetExitAngOffset()` | `ENT:SetExitAngOffset(value)` |
