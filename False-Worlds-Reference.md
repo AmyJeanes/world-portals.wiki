@@ -15,7 +15,7 @@ _Write an intro for this page above the generated block._
 | `baselight` | [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | No |  |
 | `skybox` | [`worldportals_false_world_part?`](#worldportals_false_world_part) | No |  |
 | `models` | `table<string,`[`worldportals_false_world_part`](#worldportals_false_world_part)`>` | Yes |  |
-| `lights` | `table[]?` | No |  |
+| `lights` | `LocalLight[]?` | No |  |
 
 ## `worldportals_false_world_part`
 
