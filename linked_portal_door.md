@@ -9,22 +9,22 @@ _Write an intro for this page above the generated block._
 
 | Variable | Type | Getter | Setter |
 |-|-|-|-|
-| [`CustomLink`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L204) | `string` | `ENT:GetCustomLink()` | `ENT:SetCustomLink(value)` |
-| [`CustomModel`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L217) | `string` | `ENT:GetCustomModel()` | `ENT:SetCustomModel(value)` |
-| [`CustomModelAngOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L216) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetCustomModelAngOffset()` | `ENT:SetCustomModelAngOffset(value)` |
-| [`CustomModelPosOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L215) | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | `ENT:GetCustomModelPosOffset()` | `ENT:SetCustomModelPosOffset(value)` |
-| [`DisappearDist`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L199) | `number` | `ENT:GetDisappearDist()` | `ENT:SetDisappearDist(value)` |
-| [`EnableCollision`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L210) | `boolean` | `ENT:GetEnableCollision()` | `ENT:SetEnableCollision(value)` |
-| [`EnableTeleport`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L209) | `boolean` | `ENT:GetEnableTeleport()` | `ENT:SetEnableTeleport(value)` |
-| [`Exit`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L195) | `linked_portal_door` | `ENT:GetExit()` | `ENT:SetExit(value)` |
-| [`ExitAngOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L213) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetExitAngOffset()` | `ENT:SetExitAngOffset(value)` |
-| [`ExitPosOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L212) | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | `ENT:GetExitPosOffset()` | `ENT:SetExitPosOffset(value)` |
-| [`FalseWorld`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L205) | `string` | `ENT:GetFalseWorld()` | `ENT:SetFalseWorld(value)` |
-| [`Height`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L198) | `number` | `ENT:GetHeight()` | `ENT:SetHeight(value)` |
-| [`Inverted`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L207) | `boolean` | `ENT:GetInverted()` | `ENT:SetInverted(value)` |
-| [`Open`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L208) | `boolean` | `ENT:GetOpen()` | `ENT:SetOpen(value)` |
-| [`Thickness`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L200) | `number` | `ENT:GetThickness()` | `ENT:SetThickness(value)` |
-| [`Transparency`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L201) | `number` | `ENT:GetTransparency()` | `ENT:SetTransparency(value)` |
-| [`Width`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L197) | `number` | `ENT:GetWidth()` | `ENT:SetWidth(value)` |
-| [`ZFar`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L202) | `number` | `ENT:GetZFar()` | `ENT:SetZFar(value)` |
+| [`CustomLink`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L201) | `string` | `ENT:GetCustomLink()` | `ENT:SetCustomLink(value)` |
+| [`CustomModel`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L214) | `string` | `ENT:GetCustomModel()` | `ENT:SetCustomModel(value)` |
+| [`CustomModelAngOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L213) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetCustomModelAngOffset()` | `ENT:SetCustomModelAngOffset(value)` |
+| [`CustomModelPosOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L212) | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | `ENT:GetCustomModelPosOffset()` | `ENT:SetCustomModelPosOffset(value)` |
+| [`DisappearDist`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L196) | `number` | `ENT:GetDisappearDist()` | `ENT:SetDisappearDist(value)` |
+| [`EnableCollision`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L207) | `boolean` | `ENT:GetEnableCollision()` | `ENT:SetEnableCollision(value)` |
+| [`EnableTeleport`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L206) | `boolean` | `ENT:GetEnableTeleport()` | `ENT:SetEnableTeleport(value)` |
+| [`Exit`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L192) | `linked_portal_door` | `ENT:GetExit()` | `ENT:SetExit(value)` |
+| [`ExitAngOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L210) | [`Angle`](https://wiki.facepunch.com/gmod/Angle) | `ENT:GetExitAngOffset()` | `ENT:SetExitAngOffset(value)` |
+| [`ExitPosOffset`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L209) | [`Vector`](https://wiki.facepunch.com/gmod/Vector) | `ENT:GetExitPosOffset()` | `ENT:SetExitPosOffset(value)` |
+| [`FalseWorld`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L202) | `string` | `ENT:GetFalseWorld()` | `ENT:SetFalseWorld(value)` |
+| [`Height`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L195) | `number` | `ENT:GetHeight()` | `ENT:SetHeight(value)` |
+| [`Inverted`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L204) | `boolean` | `ENT:GetInverted()` | `ENT:SetInverted(value)` |
+| [`Open`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L205) | `boolean` | `ENT:GetOpen()` | `ENT:SetOpen(value)` |
+| [`Thickness`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L197) | `number` | `ENT:GetThickness()` | `ENT:SetThickness(value)` |
+| [`Transparency`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L198) | `number` | `ENT:GetTransparency()` | `ENT:SetTransparency(value)` |
+| [`Width`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L194) | `number` | `ENT:GetWidth()` | `ENT:SetWidth(value)` |
+| [`ZFar`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/shared.lua#L199) | `number` | `ENT:GetZFar()` | `ENT:SetZFar(value)` |
 <!-- END GENERATED API REFERENCE -->
