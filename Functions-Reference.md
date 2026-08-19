@@ -7,12 +7,12 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`wp.addfalseworld`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sh_falseworlds.lua#L16)(`T`: [`worldportals_false_world`](False-Worlds-Reference#worldportals_false_world)) | - |
+| [`wp.addfalseworld`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sh_falseworlds.lua#L21)(`T`: [`worldportals_false_world`](False-Worlds-Reference#worldportals_false_world)) | - |
 | [`wp.GetFirstPortalHit`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sh_utils.lua#L183)(`source`: [`Vector`](https://wiki.facepunch.com/gmod/Vector), `direction`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `{ Distance: number, `[`Entity`](https://wiki.facepunch.com/gmod/Entity)`: `[`linked_portal_door`](linked_portal_door)`?, HitPos: `[`Vector`](https://wiki.facepunch.com/gmod/Vector)` }` | Returns the first portal hit starting from a source position and given the direction of the vector |
 | [`wp.GetRecurseDepth`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L95)() -> `integer` | - |
 | [`wp.IsEnabled`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L90)() -> `boolean` | - |
 | [`wp.IsGhosting`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_ghosts.lua#L38)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `boolean` | Lets a consumer that also drives ent's RenderOverride yield to us while we ghost it. |
-| [`wp.IsRenderingPortalView`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L104)() -> `boolean` | - |
+| [`wp.IsRenderingPortalView`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L105)() -> `boolean` | - |
 | [`wp.LoadFolder`](https://github.com/AmyJeanes/world-portals/blob/main/lua/autorun/worldportals_init.lua#L10)(`folder`: `string`, `noprefix`: `boolean?`) | - |
 | [`wp.RegisterPortal`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sh_portals.lua#L22)(`portal`: [`linked_portal_door`](linked_portal_door)) | - |
 | [`wp.TransformPortalAngle`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sh_utils.lua#L168)(`angle`: [`Angle`](https://wiki.facepunch.com/gmod/Angle), `portal`: [`linked_portal_door`](linked_portal_door), `exit_portal`: [`linked_portal_door`](linked_portal_door)) -> [`Angle`](https://wiki.facepunch.com/gmod/Angle) | Transforms an angle from one portal to another |
