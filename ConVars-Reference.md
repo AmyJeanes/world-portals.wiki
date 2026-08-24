@@ -29,7 +29,7 @@ _Developer-facing debug convars and commands._
 |-|-|-|-|-|
 | [`worldportals_debug`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_debug.lua#L3) | `0` (0-3) | `FCVAR_ARCHIVE` | Client | World Portals - Debug overlay (0=off, 1=clipped to visible, 2=rendered only, 3=all incl. culled) |
 | [`worldportals_debug_3d`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_debug.lua#L163) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - Per-eye 3D render-decision overlay |
-| [`worldportals_debug_collision`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_frame/cl_init.lua#L3) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - draw portal collision frames (debug) |
+| [`worldportals_debug_collision`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_frame/cl_init.lua#L3) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | World Portals - draw portal collision frames and the Touch trigger volume (debug) |
 | [`worldportals_debug_predict`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_predictdebug.lua#L9) | `0` (0-1) | `FCVAR_ARCHIVE` | Client | Show predicted player teleport debug HUD |
 | [`worldportals_debug_voidsky`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_voidsky.lua#L10) | `0` | `FCVAR_ARCHIVE` | Client | - |
 <!-- END GENERATED API REFERENCE -->
