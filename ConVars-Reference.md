@@ -16,7 +16,7 @@ _Write an intro for this page above the generated block._
 | [`worldportals_npc_sight`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/sv_npcsight.lua#L6) | `1` | `FCVAR_ARCHIVE` | Server | World Portals - let NPCs notice and fire at disliked targets seen through open portals |
 | [`worldportals_recurse_depth`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L64) | `2` (1-9) | `FCVAR_ARCHIVE` | Client | World Portals - Maximum portal recursion depth |
 | [`worldportals_show_self`](https://github.com/AmyJeanes/world-portals/blob/main/lua/worldportals/cl_render.lua#L979) | `1` (0-1) | `FCVAR_ARCHIVE` | Client | Show your own body inside portals |
-| [`worldportals_teleport_fraction`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/init.lua#L13) | `0.9` (0-1) | `FCVAR_ARCHIVE` | Server | Fraction (0-1) of a prop's depth that must pass through a portal before it teleports: 0 = leading edge, 0.5 = centre, 1 = fully through |
+| [`worldportals_teleport_fraction`](https://github.com/AmyJeanes/world-portals/blob/main/lua/entities/linked_portal_door/init.lua#L14) | `0.9` (0-1) | `FCVAR_ARCHIVE` | Server | Fraction (0-1) of a prop's depth that must pass through a portal before it teleports: 0 = leading edge, 0.5 = centre, 1 = fully through |
 
 ## Console Commands
 
